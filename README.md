@@ -1,7 +1,5 @@
 # Meadow privacy policy
 
-_Draft. Fill in the two bracketed items before publishing._
-
 Last updated: December 8, 2026
 
 Meadow is a feelings check-in app for children and the grown-ups who look after them. It is built so that what a family writes in it stays with that family.
